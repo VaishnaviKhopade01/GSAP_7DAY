@@ -1,0 +1,57 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    height:100vh;
+    width:100vw;
+    background-color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* .box{
+    height:250px;
+    width:250px;
+    background-color:rgb(227, 255, 127);
+    animation:move 4s infinite;
+}
+
+@keyframes move {
+    0%{
+        background-color:rgb(223, 8, 8);
+        border-radius:30%;
+    }
+    50%{
+        background-color:rgb(9, 47, 235);
+        border-radius:50%;
+    }
+    100%{
+        background-color:rgb(217, 4, 207);
+        border-radius:20%;
+    }
+} */
+
+.loader{
+    height:40px;
+    width:40px;
+    border:10px solid gray;
+    border-radius:50%;
+    border-top:10px solid blue;
+    border-left:10px solid green;
+    border-right:10px solid yellow;
+    border-bottom:10px solid red;
+    animation:loading 4s infinite ease-in-out;
+}
+
+@keyframes loading {
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+
+}
