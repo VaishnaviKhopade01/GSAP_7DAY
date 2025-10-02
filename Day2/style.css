@@ -5,11 +5,22 @@
 
 body{
     background-color:black;
-    height:100vh;
-    width:100vw;
+    height:100%;
+    color:black;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-nav{
+.box{
+    height:200px;
+    width:200px;
+    background-color:pink;
+}
+
+#heading{
+    color:white;
+    font-size:2em;
+}
+/* nav{
     height:9vh;
     background-color:gray;
     display:flex;
@@ -22,4 +33,4 @@ nav{
 .links span{
     font-size:0.7em;
     margin:0 15px;
-}
+} */
